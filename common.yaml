@@ -184,6 +184,7 @@ payload:
   - DOMAIN-SUFFIX,vercel.app
   - DOMAIN-SUFFIX,vercel.com
   - DOMAIN-SUFFIX,wallhaven.cc
+  - DOMAIN-SUFFIX,wsj.com
   - DOMAIN-SUFFIX,x.com
   - DOMAIN-SUFFIX,ycombinator.com
   - DOMAIN-SUFFIX,youtu.be
