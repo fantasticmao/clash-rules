@@ -49,13 +49,13 @@ rule-providers:
   common:
     type: http
     behavior: classical
-    url: https://rawgithub.fantasticmao.cn/clash-rules/main/common.yaml
+    url: https://rawgithub.fantasticmao.com/clash-rules/main/common.yaml
     interval: 3600
     path: ./ruleset/common.yaml
   telegramcidr:
     type: http
     behavior: classical
-    url: https://rawgithub.fantasticmao.cn/clash-rules/main/telegramcidr.yaml
+    url: https://rawgithub.fantasticmao.com/clash-rules/main/telegramcidr.yaml
     interval: 3600
     path: ./ruleset/telegramcidr.yaml
 
