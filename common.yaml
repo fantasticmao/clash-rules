@@ -104,6 +104,8 @@ payload:
   - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,grpc.io
   - DOMAIN-SUFFIX,gstatic.com
+  - DOMAIN-SUFFIX,hero-sms.com
+  - DOMAIN-SUFFIX,hero-sms.io
   - DOMAIN-SUFFIX,home-assistant.io
   - DOMAIN-SUFFIX,huggingface.co
   - DOMAIN-SUFFIX,hf.co
